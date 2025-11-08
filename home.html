@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anuj Kumar | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 15px rgba(0, 180, 216, 0.2);
+    }
+    .navbar-brand, .nav-link {
+      color: #fff !important;
+      font-weight: 600;
+    }
+    .nav-link:hover {
+      color: #00b4d8 !important;
+      text-shadow: 0 0 10px #00b4d8;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 20px;
+      background: transparent;
+    }
+
+    .hero img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 4px solid #00b4d8;
+      box-shadow: 0 0 20px #00b4d8;
+      margin-bottom: 25px;
+      animation: floatGlow 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes floatGlow {
+      from { transform: translateY(0px); }
+      to { transform: translateY(15px); }
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      text-shadow: 0 0 15px rgba(0,180,216,0.6);
+    }
+
+    .hero h3 {
+      font-size: 1.2rem;
+      color: #00b4d8;
+      height: 30px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 20px auto;
+      color: #d1d1d1;
+      line-height: 1.7;
+    }
+
+    .scroll-btn {
+      background: linear-gradient(90deg, #00b4d8, #0077b6);
+      border: none;
+      color: white;
+      border-radius: 50px;
+      padding: 12px 30px;
+      font-weight: 600;
+      transition: 0.3s ease;
+      box-shadow: 0 0 20px rgba(0,180,216,0.3);
+    }
+    .scroll-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 25px rgba(0,180,216,0.6);
+    }
+
+    /* Projects */
+    #projects {
+      padding: 80px 0;
+    }
+    #projects h2 {
+      color: #00b4d8;
+      text-shadow: 0 0 12px rgba(0,180,216,0.6);
+    }
+    hr {
+      border-color: rgba(255,255,255,0.2);
+    }
+    .btn-primary {
+      background: linear-gradient(45deg, #00b4d8, #0077b6);
+      border: none;
+    }
+    .btn-outline-dark {
+      border: 2px solid #00b4d8;
+      color: #00b4d8;
+    }
+    .btn-outline-dark:hover {
+      background: #00b4d8;
+      color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      color: #ccc;
+      padding: 20px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      margin-top: 50px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand fw-bold" href="#">Anuj Kumar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarText">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="./resume.html">Resume</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <img src="./images/Anuj kumar photo.jpeg" alt="Anuj Kumar">
+      <h1>Anuj Kumar</h1>
+      <h3 id="typewriter" class="typewriter"></h3>
+      <p>
+        Hi, I’m Anuj — a full-stack developer passionate about creating technology that feels simple, powerful, and human. I love working with Node.js, Express.js, and C++, and I’m currently pursuing my PG-DAC at CDAC Mumbai.
+      </p>
+      <button class="scroll-btn" onclick="scrollToProjects()">See My Work ↓</button>
+    </div>
+  </section>
+
+  <section id="projects" class="container">
+    <h2 class="text-center mb-5 fw-bold">Projects</h2>
+    <div class="row align-items-center mb-5">
+      <div class="col-md-6">
+        <img src="./images/OnlineShopping.png" class="img-fluid rounded shadow" alt="E-Commerce Shopping Website">
+      </div>
+      <div class="col-md-6">
+        <h3 class="fw-bold">🛒 E-Commerce Shopping Website</h3>
+        <p>
+          Designed and developed a responsive e-commerce platform using <strong>HTML, CSS, and JavaScript</strong>,
+          featuring an intuitive shopping interface across 10+ dynamic pages.
+          Integrated secure authentication and a functional shopping cart, enhancing user retention by 30%.
+        </p>
+        <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript, Bootstrap</p>
+        <a href="https://online-shopping-swart.vercel.app/" class="btn btn-primary btn-sm me-2" target="_blank">🔗 Live Demo</a>
+        <a href="https://github.com/coderAnujkumar/online-shopping" class="btn btn-outline-dark btn-sm" target="_blank">💻 GitHub</a>
+      </div>
+    </div>
+    <hr>
+
+    <!-- Project 2 -->
+    <div class="row align-items-center mb-5 flex-md-row-reverse">
+      <div class="col-md-6">
+        <img src="./images/Burger.png" class="img-fluid rounded shadow" alt="BurgerHub Website">
+      </div>
+      <div class="col-md-6">
+        <h3 class="fw-bold">🍔 BurgerHub – Online Burger Ordering System</h3>
+        <p>
+          Built a full-stack burger ordering system that allows users to browse, customize, and order burgers with secure authentication.
+          Designed a responsive user interface with dynamic cart management and seamless ordering flow.
+        </p>
+        <p><strong>Tech Stack:</strong> Node.js, Express.js, HTML, CSS, JavaScript</p>
+        <a href="https://github.com/coderAnujkumar/BurgerHub" class="btn btn-outline-dark btn-sm" target="_blank">💻 GitHub</a>
+      </div>
+    </div>
+    <hr>
+
+    <!-- Project 3 -->
+    <div class="row align-items-center mb-5">
+      <div class="col-md-6">
+        <img src="./images/MusicDrum.png" class="img-fluid rounded shadow" alt="Music Drum Website">
+      </div>
+      <div class="col-md-6">
+        <h3 class="fw-bold">🥁 Music Drum Website</h3>
+        <p>
+          Developed a fun, interactive web app that plays 26 drum sounds based on user interactions.
+          Added visual animations for dynamic feedback, achieving over 100+ user interactions in the first month.
+        </p>
+        <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript</p>
+        <a href="https://music-drum-aizz.vercel.app/" class="btn btn-primary btn-sm me-2" target="_blank">🔗 Live Demo</a>
+        <a href="https://github.com/coderAnujkumar/MusicDrum" class="btn btn-outline-dark btn-sm" target="_blank">💻 GitHub</a>
+      </div>
+    </div>
+    <hr>
+
+    <!-- Project 4 -->
+    <div class="row align-items-center mb-5 flex-md-row-reverse">
+      <div class="col-md-6">
+        <img src="./images/registration.png" class="img-fluid rounded shadow" alt="Registration System">
+      </div>
+      <div class="col-md-6">
+        <h3 class="fw-bold">🔐 Cross-Platform Registration & Login System</h3>
+        <p>
+          Engineered a secure console-based authentication system in <strong>C++</strong> with validation and file-based credential storage.
+          Designed for cross-platform compatibility to enhance user experience and accessibility.
+        </p>
+        <p><strong>Tech Stack:</strong> C++, File Handling, Data Structures</p>
+        <a href="https://github.com/coderAnujkumar/Cross-Platform-Registration-and-Login-System/tree/main/registration_form_project" class="btn btn-outline-dark btn-sm" target="_blank">💻 GitHub</a>
+      </div>
+    </div>
+    <!-- Project Cards (keep your existing ones) -->
+    <!-- You already have them perfectly structured -->
+  </section>
+
+  <footer>
+    © 2025 Anuj Kumar | Designed with 💙
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const words = ["Software Engineer", "Web Developer", "AI Enthusiast", "Problem Solver"];
+    let i = 0;
+    function typingEffect() {
+      let word = words[i].split("");
+      const loopTyping = function() {
+        if (word.length > 0) {
+          document.getElementById('typewriter').innerHTML += word.shift();
+          setTimeout(loopTyping, 100);
+        } else {
+          setTimeout(deletingEffect, 1500);
+        }
+      };
+      loopTyping();
+    }
+    function deletingEffect() {
+      let word = words[i].split("");
+      const loopDeleting = function() {
+        if (word.length > 0) {
+          word.pop();
+          document.getElementById('typewriter').innerHTML = word.join("");
+          setTimeout(loopDeleting, 50);
+        } else {
+          i = (i + 1) % words.length;
+          typingEffect();
+        }
+      };
+      loopDeleting();
+    }
+    typingEffect();
+
+    function scrollToProjects() {
+      document.getElementById("projects").scrollIntoView({ behavior: "smooth" });
+    }
+  </script>
+</body>
+</html>

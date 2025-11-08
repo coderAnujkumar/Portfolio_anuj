@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anuj Kumar | Resume</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+    body {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      font-family: 'Poppins', sans-serif;
+      color: #f8f9fa;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ---------------- NAVBAR ---------------- */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 60px;
+      background: rgba(255,255,255,0.06);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 2px 15px rgba(0,0,0,0.2);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav .logo h4 {
+      color: #00b4d8;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00b4d8;
+      text-shadow: 0 0 10px #00b4d8;
+    }
+
+    /* ---------------- CONTENT ---------------- */
+    .resume-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      padding: 80px 10%;
+      gap: 40px;
+      flex-grow: 1;
+    }
+
+    .left-section {
+      flex: 1;
+      min-width: 260px;
+      text-align: left;
+    }
+
+    .left-section h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #00b4d8;
+      text-shadow: 0 0 15px rgba(0,180,216,0.6);
+      margin-bottom: 20px;
+    }
+
+    .left-section p {
+      color: #cfd8dc;
+      font-size: 1rem;
+    }
+
+    .right-section {
+      flex: 2;
+      min-width: 320px;
+    }
+
+    /* ---------------- ACCORDION ---------------- */
+    .accordion-item {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 10px;
+      margin-bottom: 15px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+
+    .accordion-item:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 15px rgba(0,180,216,0.3);
+    }
+
+    .accordion-button {
+      background: transparent;
+      color: #fff;
+      font-weight: 600;
+      font-size: 1.2rem;
+      padding: 18px;
+      box-shadow: none !important;
+      transition: 0.3s ease;
+    }
+
+    .accordion-button:not(.collapsed) {
+      color: #00b4d8;
+      background: rgba(0,180,216,0.1);
+      text-shadow: 0 0 10px rgba(0,180,216,0.8);
+    }
+
+    .accordion-body {
+      background: rgba(255,255,255,0.02);
+      padding: 20px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      color: #d1d1d1;
+      font-size: 0.95rem;
+    }
+
+    /* ---------------- FOOTER ---------------- */
+    footer {
+      text-align: center;
+      color: #ccc;
+      padding: 25px 0;
+      font-size: 0.9rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      background: rgba(0,0,0,0.3);
+    }
+
+    /* ---------------- RESPONSIVE ---------------- */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        padding: 15px 20px;
+      }
+
+      .resume-container {
+        padding: 40px 20px;
+      }
+
+      .left-section h1 {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo"><h4>Anuj Kumar</h4></div>
+    <div>
+      <a href="./home.html">Home</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://www.linkedin.com/in/anuj-kumar-7aa58822b/" target="_blank">LinkedIn</a>
+      <a href="https://github.com/coderAnujkumar" target="_blank">GitHub</a>
+    </div>
+  </nav>
+
+  <section class="resume-container">
+    <div class="left-section">
+      <h1>My Resume</h1>
+      <p>A passionate software developer with experience in building scalable web apps, secure systems, and interactive UI designs.</p>
+    </div>
+
+    <div class="right-section">
+      <div class="accordion" id="resumeAccordion">
+
+        <!-- Education -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#education">
+              Education
+            </button>
+          </h2>
+          <div id="education" class="accordion-collapse collapse" data-bs-parent="#resumeAccordion">
+            <div class="accordion-body">
+              <p><strong>PG-DAC (Pursuing)</strong> — AIT YCP, Mumbai (2025)</p>
+              <p><strong>B.Tech (Mathematics & Computing)</strong> — Delhi Technological University (2021)</p>
+              <p><strong>Senior Secondary Education (Class XII)</strong>- 82.6%</p>
+              <p> <strong>Secondary Education (Class X) </strong>— 78%</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Work -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#work">
+              Work Experience
+            </button>
+          </h2>
+          <div id="work" class="accordion-collapse collapse" data-bs-parent="#resumeAccordion">
+            <div class="accordion-body">
+              <p>Built multiple full-stack projects including <strong>E-Commerce Web App</strong> and <strong>BurgerHub</strong> using Node.js, Express.js, and JavaScript.</p>
+              <p>Developed secure authentication systems, optimized database design, and implemented responsive UI components.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leadership -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#leadership">
+              Leadership & Extracurriculars
+            </button>
+          </h2>
+          <div id="leadership" class="accordion-collapse collapse" data-bs-parent="#resumeAccordion">
+            <div class="accordion-body">
+              <p>• IEEE Delhi Section — <strong>Outstanding Student Volunteer Award (2023)</strong></p>
+              <p>• <strong>Top 10 Finalist</strong> — Hack-O-Wars (DTU 24-hour Hackathon)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#skills">
+              Skills
+            </button>
+          </h2>
+          <div id="skills" class="accordion-collapse collapse" data-bs-parent="#resumeAccordion">
+            <div class="accordion-body">
+              <p><strong>Languages:</strong> C++, Java, C#, SQL</p>
+              <p><strong>Frontend:</strong> HTML, CSS, JavaScript, React.js</p>
+              <p><strong>Backend & DB:</strong> Node.js, Express.js, MySQL, MongoDB</p>
+              <p><strong>Tools:</strong> .NET, Git, VS Code, Figma</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2025 Anuj Kumar | All Rights Reserved</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
